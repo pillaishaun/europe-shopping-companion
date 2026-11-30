@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#20242b">
+<title>Europe Rail Companion · December 2026</title>
+<style>
+:root{--ink:#20242b;--muted:#68717d;--paper:#f2f3f5;--card:#fff;--line:#e1e4e8;--red:#c51d2b;--blue:#123d70;--gold:#d5a84d;--green:#24734e}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:linear-gradient(135deg,#20242b,#303946);color:#fff;padding:22px 0 18px}.wrap{max-width:980px;margin:auto;padding:0 16px}
+.kicker{font-size:11px;letter-spacing:.14em;font-weight:800;color:#d5d9df}.headrow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.02;letter-spacing:-.045em;margin:14px 0 8px}
+.sub{color:#d5d9df;max-width:660px}.stripe{display:flex;gap:4px;margin-top:18px}.stripe i{height:5px;flex:1;border-radius:9px}.stripe i:nth-child(1){background:#b5121b}.stripe i:nth-child(2){background:#d71920}.stripe i:nth-child(3){background:#e30613}.stripe i:nth-child(4){background:#eb0000}.stripe i:nth-child(5){background:#003b7a}
+main{padding:18px 0 50px}.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:16px;margin:0 0 14px;box-shadow:0 3px 14px #20242b08}
+h2{font-size:20px;line-height:1.2;margin:0 0 10px}h3{font-size:16px;margin:0 0 6px}
+.small{font-size:12px;color:var(--muted)}.muted{color:var(--muted)}
+.pill{display:inline-flex;align-items:center;border-radius:99px;padding:4px 9px;font-size:11px;font-weight:800;background:#eef0f3;color:#343a44}
+.pill.red{background:#fae8e9;color:#a51622}.pill.blue{background:#e8eef8;color:#164477}.pill.green{background:#e6f3eb;color:#216943}.pill.gold{background:#fbf1dc;color:#825c14}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat{background:#f5f6f7;border-radius:12px;padding:10px}.stat strong{display:block;font-size:22px;line-height:1.1}.stat span{font-size:11px;color:var(--muted)}
+.timer{background:#252a32;color:#fff;border-radius:15px;padding:15px}.timer .digits{font-variant-numeric:tabular-nums;font-size:clamp(30px,8vw,46px);font-weight:800;letter-spacing:-.04em;line-height:1.15}.timer .timerlabel{color:#cbd1d9;font-size:12px}
+.journey{border:1px solid var(--line);border-radius:15px;overflow:hidden;margin:10px 0;background:#fff}
+.jhead{padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;color:#fff;background:#333b47}
+.jhead.red{background:#9f1520}.jhead.blue{background:#123d70}.jhead.swiss{background:#b00016}.jhead.euro{background:#242b36}
+.jbody{padding:14px}.route{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}.time{font-size:25px;font-weight:800;font-variant-numeric:tabular-nums}.station{font-size:12px;color:var(--muted)}.arrow{text-align:center;color:var(--muted);font-size:12px}.details{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+details{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}summary{font-weight:750;cursor:pointer;list-style:none}summary:after{content:"＋";float:right;color:var(--muted)}details[open] summary:after{content:"−"}
+.step{border-left:3px solid #d9dde3;padding:0 0 12px 13px;margin:8px 0 0 5px}.step:last-child{padding-bottom:0}.step strong{display:block}
+.notice{background:#fff8e8;border:1px solid #f0dfb6;border-radius:12px;padding:11px;font-size:13px}
+.facility{display:flex;gap:9px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #eef0f2}.facility:last-child{border:0}.ico{font-size:20px;width:26px}
+a{color:#164b86;text-decoration:none;font-weight:700}a:hover{text-decoration:underline}
+button{border:0;border-radius:10px;padding:10px 13px;background:#252a32;color:white;font-weight:750;font-size:13px;cursor:pointer}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.btnlight{background:#eef0f3;color:#252a32}
+.lang{display:grid;grid-template-columns:1fr 1fr;gap:8px}.word{background:#f5f6f7;border-radius:10px;padding:9px}.word b{display:block}
+.checklist label{display:flex;gap:9px;padding:7px 0;border-bottom:1px solid #eef0f2;font-size:13px}.checklist input{width:18px;height:18px;accent-color:#b5121b}
+footer{padding:10px 0 30px;color:var(--muted);font-size:11px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.wrap{padding:0 13px}.card{padding:14px}.headrow{align-items:flex-start}.stats{gap:6px}.stat strong{font-size:19px}.time{font-size:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="headrow"><div class="kicker">SHAUN · YAADHNA · SOPHIA · KAYAN</div><span class="pill">DECEMBER 2026</span></div>
+<h1>Rail & Transfer<br>Companion</h1>
+<div class="sub">Seven rail travel days, station walkthroughs, connection timers and the little things that make travelling as a family easier.</div>
+<div class="stripe"><i></i><i></i><i></i><i></i><i></i></div>
+</div></header>
+<main class="wrap">
+<section class="card">
+<h2>Live journey countdown</h2>
+<div class="timer">
+<div class="timerlabel" id="nextLabel">NEXT DEPARTURE</div>
+<div style="font-size:18px;font-weight:800;margin:3px 0 5px" id="nextRoute">Rome → Florence</div>
+<div class="digits" id="countdown">--d --:--:--</div>
+<div class="timerlabel" id="nextMeta">Saturday 5 December · 08:10</div>
+</div>
+<p class="small" style="margin:9px 0 0">The timer uses your device's local time and updates while this page is open. It is a planning aid, not a live train-status feed.</p>
+</section>
+<section class="card">
+<h2>At a glance</h2>
+<div class="stats"><div class="stat"><strong>7</strong><span>Travel dates</span></div><div class="stat"><strong>4</strong><span>Travellers</span></div><div class="stat"><strong>5+</strong><span>Rail operators</span></div></div>
+<div class="notice" style="margin-top:12px"><b>Important:</b> Always check the station departure board and operator app for the live platform, coach position and disruption updates. Platform numbers are deliberately not pre-filled because they can change.</div>
+</section>
+<section class="card">
+<h2>Your journeys</h2>
+<p class="small">Tap a journey to expand the train details, navigation tips and station essentials.</p>
+<div id="journeys"></div>
+</section>
+<section class="card">
+<h2>Station sign decoder</h2>
+<p class="small">English is common at major international stations, but these words help when signs are local-language first.</p>
+<div class="lang">
+<div class="word"><b>Partenze</b>Departures · Italian</div><div class="word"><b>Binario</b>Platform / track · Italian</div>
+<div class="word"><b>Départs</b>Departures · French</div><div class="word"><b>Voie</b>Platform / track · French</div>
+<div class="word"><b>Abfahrt</b>Departure · German</div><div class="word"><b>Gleis</b>Platform / track · German</div>
+<div class="word"><b>Vertrek</b>Departure · Dutch / Flemish</div><div class="word"><b>Spoor</b>Platform / track · Dutch / Flemish</div>
+<div class="word"><b>Arrivi / Arrivées</b>Arrivals · Italian / French</div><div class="word"><b>Uitgang / Sortie</b>Exit · Dutch / French</div>
+</div>
+<p class="small" style="margin-bottom:0">Also look for pictograms: 🚻 toilets · ℹ information · 🛗 lift · 🛍 shops · ☕ café · 🧳 luggage storage.</p>
+</section>
+<section class="card">
+<h2>Before boarding · family checklist</h2>
+<div class="checklist">
+<label><input type="checkbox"> All four tickets / QR codes ready</label>
+<label><input type="checkbox"> Passports or accepted ID accessible</label>
+<label><input type="checkbox"> Departure board checked: train number, destination and platform</label>
+<label><input type="checkbox"> Coach number and seat numbers checked</label>
+<label><input type="checkbox"> Three large suitcases, two carry-ons and backpack counted</label>
+<label><input type="checkbox"> Toilets and water sorted before boarding</label>
+<label><input type="checkbox"> Family together before the train doors close</label>
+</div>
+<p class="small">The checkboxes are local to this page session; they are not saved to an account.</p>
+</section>
+<section class="card">
+<h2>Official station maps & information</h2>
+<ul class="small">
+<li><a href="https://www.nsinternational.com/en/stations/station-maps-floor-plan" target="_blank" rel="noopener">NS International station maps</a> — maps for Amsterdam Centraal, Brussels-Midi, Paris Gare du Nord / Gare de Lyon and Swiss stations including Lausanne.</li>
+<li><a href="https://www.rfi.it/en/stations/milano-centrale.html" target="_blank" rel="noopener">RFI · Milano Centrale</a> — official station facilities and live departure information.</li>
+<li><a href="https://www.rfi.it/en/stations/firenze-santa-maria-novella.html" target="_blank" rel="noopener">RFI · Firenze Santa Maria Novella</a> — official station facilities and platform information.</li>
+<li><a href="https://www.rfi.it/it/stazioni/roma-termini.html" target="_blank" rel="noopener">RFI · Roma Termini</a> — station services.</li>
+</ul>
+</section>
+<footer>Prepared from the supplied family rail itinerary and tickets. This companion is an organiser, not a replacement for original tickets, QR codes or live operator information. Check facilities, opening hours, platform and train status on the day.</footer>
+</main>
+<script>
+const journeys=[
+{date:"2026-12-05",dateLabel:"Saturday 5 December",route:"Rome → Florence",accent:"red",operator:"FRECCIAROSSA",from:"Roma Termini",to:"Firenze S. M. Novella",dep:"08:10",arr:"09:46",train:"Frecciarossa 9516",class:"1st Business",coach:"3",seats:"7A · 7B · 8A · 8B",pnr:"EYL8YN",tips:["Arrive at Roma Termini with time to locate the departure board. Search for train 9516 and destination Firenze S. M. Novella.","Follow Partenze (departures), then Binario (platform/track). The platform is shown on the live board; don't rely on an old screenshot.","Check the coach number on the platform display or train side before boarding. Your family is in Coach 3."],facilities:"Both stations have toilets, cafés / food outlets and shops. At Firenze SMN, the station operator lists restrooms, shopping, pharmacy, luggage store and assistance services. Allow time for any paid toilet access.",links:[["Roma Termini station info","https://www.rfi.it/it/stazioni/roma-termini.html"],["Florence station info","https://www.rfi.it/en/stations/firenze-santa-maria-novella.html"]]},
+{date:"2026-12-06",dateLabel:"Sunday 6 December · outbound",route:"Florence → Pisa",accent:"red",operator:"REGIONALE",from:"Firenze S. M. Novella",to:"Pisa Centrale",dep:"08:28",arr:"09:28",train:"Regionale 18279",class:"Regional service",coach:"Not shown in supplied summary",seats:"Four individual QR tickets confirmed in app",pnr:"Trainline code 2916349194",tips:["Look for Partenze and find Regionale 18279. Regional trains may show the final destination rather than Pisa as the headline destination; check the train number and calling points.","Regional tickets may have different validation rules depending on ticket format. Follow the instructions printed on your individual ticket / app; don't assume a paper validation step is needed for an app QR ticket.","Check the return train's platform separately at Pisa."],facilities:"Firenze SMN has toilets, cafés, shops, pharmacy and luggage storage listed by station information. Pisa Centrale has station services; confirm the nearest facility once inside and prioritise the train platform.",links:[["Florence station info","https://www.rfi.it/en/stations/firenze-santa-maria-novella.html"]]},
+{date:"2026-12-06",dateLabel:"Sunday 6 December · return",route:"Pisa → Florence",accent:"red",operator:"REGIONALE",from:"Pisa Centrale",to:"Firenze S. M. Novella",dep:"14:54",arr:"16:08",train:"Regionale 18395",class:"Regional service",coach:"Not shown in supplied summary",seats:"Four individual QR tickets confirmed in app",pnr:"Trainline code 2916349221",tips:["At Pisa Centrale, check the live departures board for Regionale 18395 and Firenze S. M. Novella.","Follow Binario / platform signs after the board shows the track. Re-check shortly before departure in case it changes."],facilities:"Use the station toilets and buy water/snacks before heading to the platform if time allows. Exact shop locations and opening hours are not confirmed here.",links:[]},
+{date:"2026-12-07",dateLabel:"Monday 7 December",route:"Florence → Venice",accent:"red",operator:"FRECCIAROSSA",from:"Firenze S. M. Novella",to:"Venezia S. Lucia",dep:"12:20",arr:"14:34",train:"Frecciarossa 9416",class:"Premium",coach:"4",seats:"10C · 10D · 11C · 11D",pnr:"FQ4AA5",tips:["Find train 9416 on the Partenze board and confirm Venezia S. Lucia as destination.","Follow the displayed Binario. At the platform, find Coach 4 and board at the matching carriage marker if shown.","On arrival, follow Uscita / Exit and the signs for the water taxi landing. Your private water taxi to Splendid Venice is arranged."],facilities:"Firenze SMN has toilets, shops, pharmacy, food and luggage storage. Venezia Santa Lucia has cafés and shops in the station area; toilets are available but check signs and any access charge. Head to the water-taxi pier after collecting your bags.",links:[["Florence station info","https://www.rfi.it/en/stations/firenze-santa-maria-novella.html"]],transfer:"Private water taxi Santa Lucia → Splendid Venice Hotel · €285 · Pay stewardess by cash or card."},
+{date:"2026-12-09",dateLabel:"Wednesday 9 December · connection day",route:"Venice → Milan → Visp → Zermatt",accent:"red",operator:"FRECCIAROSSA + EUROCITY + SWISS RAIL",legs:[{from:"Venezia S. Lucia",to:"Milano Centrale",dep:"11:48",arr:"14:15",train:"Frecciarossa 9728",class:"1st Business",coach:"3",seats:"Shaun 7B · Yaadhna 7A · Sophia 8A · Kayan 8B",pnr:"F23MG5"},{from:"Milano Centrale",to:"Visp",dep:"15:10",arr:"17:25",train:"EuroCity 64",class:"2nd Class",coach:"7",seats:"Shaun 73 · Yaadhna 71 · Sophia 72 · Kayan 78",pnr:"830225840825 / PNR F23MG5"},{from:"Visp",to:"Zermatt",dep:"17:37",arr:"18:50",train:"SBB 355",class:"2nd Class",coach:"Not shown",seats:"2 adults · 2 children",pnr:"SBB booking / travel solution shown"}],tips:["At Venezia Santa Lucia, find Frecciarossa 9728 and Milano Centrale on the departure board. Your four seats are in Coach 3.","Milan connection: 55 minutes. As soon as you arrive, check the board for EuroCity 64 to Visp. Look for the platform (Binario) and Coach 7. Do not stop to browse.","Coach 7 seats: Shaun 73, Yaadhna 71, Sophia 72, Kayan 78. Keep the family together while finding the carriage; seats are assigned individually.","Your itinerary shows SBB 355 departing Visp at 17:37 and arriving Zermatt at 18:50. You have 12 minutes after EuroCity 64 arrives at 17:25. Check the live board for the platform and follow signs for Zermatt / Zermatt Bahnhof.","Hotel Alpenhof pickup is arranged at Zermatt station. Contact the hotel if the arrival train changes significantly."],facilities:"Milano Centrale has toilets, cafés, restaurants, shops, supermarket / minimarket, pharmacy, luggage deposit and information services. Toilets are on the mezzanine and platform levels; some general toilets are paid. With only 55 minutes, board first and use facilities only if time is safe. Visp is a smaller interchange: use station signs and staff; don't assume a long shopping stop.",links:[["Milano Centrale · official RFI facilities","https://www.rfi.it/en/stations/milano-centrale.html"],["Milano Centrale · station guide","https://www.grandistazioni.it/en/our-stations/milano-centrale.html"]],transfer:"Zermatt station → Hotel Alpenhof · Hotel pickup arranged · Cost not specified."},
+{date:"2026-12-11",dateLabel:"Friday 11 December",route:"Zermatt → Visp → Lausanne → Paris",accent:"blue",operator:"SBB + TGV LYRIA",legs:[{from:"Zermatt",to:"Visp",dep:"09:06",arr:"10:19",train:"R42",class:"As ticketed",coach:"Platform 5 → 3",seats:"Direction Fiesch",pnr:"SBB order 151504879468"},{from:"Visp",to:"Lausanne",dep:"10:36",arr:"12:12",train:"IR 90",class:"As ticketed",coach:"Platform 6 → 8",seats:"Direction Genève-Aéroport",pnr:"SBB order 151504879468"},{from:"Lausanne",to:"Paris Gare de Lyon",dep:"12:19",arr:"16:04",train:"TGV Lyria 9268",class:"1st Class",coach:"12 · Platform 7",seats:"256 · 257 · 259 · 260",pnr:"39EDR2"}],tips:["Your SBB itinerary shows train R42 at 09:06 from Platform 5, direction Fiesch, arriving Visp at 10:19 on Platform 3. Follow the platform signs and verify the live board on the day.","At Visp, you have 17 minutes: arrive Platform 3 at 10:19, then depart Platform 6 at 10:36 on IR 90 towards Genève-Aéroport. Follow the change signs and verify the live board.","At Lausanne, you have 7 minutes: arrive Platform 8 at 12:12, then depart Platform 7 at 12:19 on TGV Lyria 9268 to Paris Gare de Lyon. This is a short platform change, so go directly to Platform 7 and verify the live board.","Your four seats are 256, 257, 259 and 260. Confirm each passenger's individual seat on their ticket.","On arrival at Paris Gare de Lyon, follow Sortie / Exit and the taxi / pre-booked pickup signs. Your private van is booked with driver Gilles Raoull."],facilities:"Lausanne is a major station with shops, cafés and toilets, but your 7-minute change from Platform 8 to Platform 7 is not a shopping stop. Use toilets at Zermatt before departure or Paris after arrival. Station maps for Lausanne and Paris Gare de Lyon are available from NS International.",links:[["Lausanne station map","https://www.nsinternational.com/en/stations/station-maps-floor-plan"],["Paris Gare de Lyon station map","https://www.nsinternational.com/en/stations/station-maps-floor-plan"]],transfer:"Paris Gare de Lyon → Sofitel Paris Baltimore · Private van · Driver Gilles Raoull · Voucher 14461-6 · €120."},
+{date:"2026-12-14",dateLabel:"Monday 14 December",route:"Paris → Brussels → Bruges",accent:"euro",operator:"EUROSTAR + SNCB",legs:[{from:"Paris Gare du Nord",to:"Bruxelles-Midi / Brussel-Zuid",dep:"10:55",arr:"12:17",train:"Eurostar 9429",class:"Standard",coach:"7",seats:"13 · 14 · 18 · 17",pnr:"Eurostar tickets issued for all four"},{from:"Brussels-Midi",to:"Brugge",dep:"12:51",arr:"13:50",train:"SNCB",class:"2nd Class",coach:"Unreserved",seats:"Unreserved seating",pnr:"GSQTGJP"}],tips:["At Paris Gare du Nord, follow Départs and find Eurostar 9429 to Bruxelles-Midi. Arrive at the station by 10:35 as stated in your itinerary.","Follow Eurostar signs and allow for the operator's boarding / ticket checks. Your coach is 7; confirm seat details on each ticket.","Your booking shows an SNCB train from Brussels-Midi at 12:51, arriving Brugge at 13:50. You have 34 minutes after Eurostar arrives at 12:17. Follow SNCB signs, check the live board for Brugge and confirm the platform; seating is unreserved.","At Brugge, follow Uitgang / Exit and taxi / walking signs to Grand Hotel Casselbergh."],facilities:"Paris Gare du Nord and Brussels-Midi are major stations with food, shops, toilets and information points. Use official station maps before travel. The Brussels connection time is not fixed in the supplied summary, so don't assume a particular SNCB departure.",links:[["Paris Gare du Nord station map","https://www.nsinternational.com/en/stations/station-maps-floor-plan"],["Brussels-Midi station map","https://www.nsinternational.com/en/stations/station-maps-floor-plan"]]},
+{date:"2026-12-16",dateLabel:"Wednesday 16 December",route:"Bruges → Brussels → Amsterdam",accent:"euro",operator:"SNCB + EUROSTAR",legs:[{from:"Brugge",to:"Bruxelles-Midi / Brussel-Zuid",dep:"09:30",arr:"10:27",train:"SNCB",class:"1st Class",coach:"Unreserved",seats:"Unreserved seating",pnr:"RMFGFFQ"},{from:"Brussels-Midi",to:"Amsterdam Centraal",dep:"10:53",arr:"12:50",train:"Eurostar 9321",class:"Plus",coach:"13",seats:"12 · 13 · 16 · 15",pnr:"Eurostar tickets issued for all four"}],tips:["Your booking shows SNCB departing Brugge at 09:30 and arriving Brussels-Midi at 10:27. Eurostar 9321 departs at 10:53, giving you 26 minutes to change platforms and complete any required boarding checks. Follow Eurostar signs immediately on arrival and verify the live platform.","At Brugge, follow Vertrek / Départs and check the board for Brussels-Midi. SNCB 1st Class is unreserved on this ticket.","At Brussels-Midi, follow Eurostar signs, then find train 9321 to Amsterdam Centraal. Confirm Coach 13 and each person's seat from their individual ticket.","At Amsterdam Centraal, follow Uitgang / Exit and the IJ-zijde exit signs for your pre-booked Mercedes V-Class pickup. The transfer is at the IJ-side, not the city-centre side."],facilities:"Brugge station has basic passenger facilities; Brussels-Midi has shops, cafés, toilets and station services. With the Eurostar departure at 10:53, plan the Brugge departure around the operator's required arrival/check-in time. Amsterdam Centraal has extensive facilities, but go to the IJ-zijde pickup after collecting luggage.",links:[["Brussels-Midi station map","https://www.nsinternational.com/en/stations/station-maps-floor-plan"],["Amsterdam Centraal station map","https://www.nsinternational.com/en/stations/station-maps-floor-plan"]],transfer:"Amsterdam Centraal (IJ-zijde) → Sofitel Legend The Grand · Mercedes V-Class · Driver sign · €135 charged to hotel bill."}
+];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function dt(date,time){return new Date(`${date}T${time}:00`)}
+function nextDeparture(){let now=new Date(), items=[];for(const j of journeys){if(j.legs){j.legs.forEach((l,i)=>{if(l.dep!=="Not printed"&&l.dep!=="Not fixed in summary")items.push({date:j.date,time:l.dep,route:j.route,meta:`${j.dateLabel} · ${l.train} · ${l.from}`,index:journeys.indexOf(j),leg:i})})}else items.push({date:j.date,time:j.dep,route:j.route,meta:`${j.dateLabel} · ${j.train}`,index:journeys.indexOf(j),leg:0})}return items.filter(x=>dt(x.date,x.time)>now).sort((a,b)=>dt(a.date,a.time)-dt(b.date,b.time))[0]}
+function tick(){const n=nextDeparture(),now=new Date();if(!n){document.getElementById("nextLabel").textContent="ALL LISTED RAIL DEPARTURES HAVE PASSED";document.getElementById("nextRoute").textContent="Have a wonderful journey";document.getElementById("countdown").textContent="—";document.getElementById("nextMeta").textContent="This itinerary is for December 2026.";return}
+document.getElementById("nextLabel").textContent="COUNTDOWN TO NEXT RAIL DEPARTURE";document.getElementById("nextRoute").textContent=n.route;document.getElementById("nextMeta").textContent=n.meta;
+let ms=dt(n.date,n.time)-now,days=Math.floor(ms/86400000);ms%=86400000;let h=Math.floor(ms/3600000);ms%=3600000;let m=Math.floor(ms/60000);let s=Math.floor(ms%60000/1000);document.getElementById("countdown").textContent=`${days}d ${String(h).padStart(2,"0")}:${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`}
+function render(){
+let root=document.getElementById("journeys");
+root.innerHTML=journeys.map((j,i)=>{let legs=j.legs||[{from:j.from,to:j.to,dep:j.dep,arr:j.arr,train:j.train,class:j.class,coach:j.coach,seats:j.seats,pnr:j.pnr}];
+let legsHtml=legs.map((l,k)=>`<div class="step"><strong>${esc(l.from)} → ${esc(l.to)}</strong><div class="route"><div><div class="time">${esc(l.dep)}</div><div class="station">Departure</div></div><div class="arrow">🚆<br>→</div><div style="text-align:right"><div class="time">${esc(l.arr)}</div><div class="station">Arrival</div></div></div><div class="details"><span class="pill">${esc(l.train)}</span><span class="pill">${esc(l.class)}</span>${l.coach&&l.coach!=="Not shown"&&l.coach!=="Not reserved"?`<span class="pill">Coach ${esc(l.coach)}</span>`:""}${l.seats&&l.seats!=="Not shown"&&l.seats!=="Not reserved"?`<span class="pill">${esc(l.seats)}</span>`:""}</div><div class="small">Reference: ${esc(l.pnr||"Not separately shown")}</div></div>`).join("");
+return `<article class="journey"><div class="jhead ${j.accent}"><div><div class="small" style="color:#e2e5e9">${esc(j.dateLabel)}</div><b>${esc(j.route)}</b></div><span class="pill" style="background:#ffffff22;color:white">${esc(j.operator)}</span></div><div class="jbody">${legsHtml}<details><summary>Station walkthrough & signs</summary>${(j.tips||[]).map((t,n)=>`<div class="step"><strong>Step ${n+1}</strong>${esc(t)}</div>`).join("")}</details><details><summary>Toilets, food, shops & facilities</summary><p>${esc(j.facilities||"Check station signage and live station information for facilities.")}</p><div class="details"><span class="pill">🚻 Toilets</span><span class="pill">☕ Food & drink</span><span class="pill">🛍 Shops</span><span class="pill">🛗 Lifts</span><span class="pill">ℹ Information</span></div></details>${j.transfer?`<div class="notice" style="margin-top:12px"><b> onward transfer:</b> ${esc(j.transfer)}</div>`:""}<div class="btnrow">${(j.links||[]).map(([t,u])=>`<a class="pill blue" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join("")}</div></div></article>`}).join("");
+}
+render();tick();setInterval(tick,1000);
+</script>
+</body></html>
