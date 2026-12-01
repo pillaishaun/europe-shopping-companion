@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101b2b">
+<title>The Pillai Family Europe Adventure 2026</title>
+<style>
+:root{--navy:#101b2b;--navy2:#17263a;--panel:#1d2c40;--panel2:#24364d;--gold:#d6b56d;--gold2:#f0d99f;--ink:#f8f7f2;--muted:#b9c3d0;--line:rgba(214,181,109,.22);--green:#9ac7a4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#263b54 0,#101b2b 48%,#0c1522 100%);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}
+button,a{font:inherit}.wrap{max-width:850px;margin:auto;padding:22px 18px 60px}.hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:26px;background:linear-gradient(135deg,rgba(16,27,43,.98),rgba(29,44,64,.92));padding:28px 24px 22px;box-shadow:0 20px 60px #0005}
+.eyebrow{color:var(--gold);font-size:.72rem;letter-spacing:.22em;font-weight:800;text-transform:uppercase}.hero h1{font-family:Georgia,serif;font-weight:500;line-height:1.04;font-size:clamp(2.2rem,7vw,4rem);margin:13px 0 8px;max-width:620px}.hero h1 span{display:block;color:var(--gold)}.sub{color:var(--muted);font-size:.95rem}.hero-art{height:205px;margin:22px -24px 0;position:relative;overflow:hidden;background:linear-gradient(110deg,#24364d,#60768b 42%,#b58d64);isolation:isolate}
+.hero-art:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,27,43,.1),rgba(16,27,43,.0)),url("https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1400&q=85") center 48%/cover;opacity:.78;z-index:-2}
+.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(16,27,43,.9),transparent 75%);z-index:-1}
+.route-map{position:absolute;inset:0;width:100%;height:100%;display:block}
+.route-map .land{fill:#34495d;stroke:#6f8191;stroke-width:1.1;opacity:.82}
+.route-map .coast{fill:none;stroke:#8295a5;stroke-width:1;opacity:.55}
+.route-map .route{fill:none;stroke:#e2c47e;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:5 5;filter:drop-shadow(0 1px 3px #000)}
+.route-map .stop{fill:#f3d99a;stroke:#15263a;stroke-width:2}
+.route-map .stop.current{fill:#fff;stroke:#d6b56d;stroke-width:3}
+.route-map text{font-family:ui-sans-serif,system-ui,sans-serif;fill:#fff;font-size:9px;font-weight:700;paint-order:stroke;stroke:#142338;stroke-width:2.7px;stroke-linejoin:round}
+.route-map .landmark{fill:#e7c77e;font-size:7px;font-weight:600}
+.map-caption{position:absolute;left:18px;bottom:13px;z-index:2;color:#fff;font-size:.72rem;letter-spacing:.08em;text-shadow:0 1px 4px #000}
+
+.art-label{position:absolute;bottom:16px;left:24px;color:#fff;font-family:Georgia,serif;font-size:1.2rem;letter-spacing:.04em}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:16px}.stat{background:#1d2c40;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}.stat b{display:block;color:var(--gold2);font:1.35rem Georgia,serif}.stat small{color:var(--muted);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:30px 2px 13px}.section-head h2{font:1.55rem Georgia,serif;margin:0}.section-head p{margin:0;color:var(--muted);font-size:.78rem}
+.status{display:flex;gap:10px;align-items:center;background:#1b2c40;border:1px solid var(--line);border-radius:15px;padding:13px 15px;margin-top:17px}.pulse{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px #d6b56d20;flex:none}.status strong{color:var(--gold2)}.status span{color:var(--muted);font-size:.83rem}
+.journey{display:flex;flex-direction:column;gap:13px}.tile{display:grid;grid-template-columns:112px 1fr auto;align-items:center;gap:14px;text-align:left;width:100%;padding:10px 13px 10px 10px;border:1px solid rgba(255,255,255,.09);border-radius:19px;background:linear-gradient(110deg,#1b2a3e,#22354b);color:var(--ink);cursor:pointer;transition:.2s;position:relative;overflow:hidden}.tile:hover{transform:translateY(-2px);border-color:var(--gold)}.tile.active{border:1.5px solid var(--gold);background:linear-gradient(110deg,#2b3c50,#3a4551);box-shadow:0 0 0 3px #d6b56d19,0 12px 30px #0003}.tile.done{opacity:.72}.photo{height:91px;border-radius:12px;background-size:cover;background-position:center;position:relative}.photo:after{content:"";position:absolute;inset:0;border-radius:12px;background:linear-gradient(0deg,#101b2b55,transparent)}.tile-main{min-width:0}.tile-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.tile h3{font:1.25rem Georgia,serif;margin:0}.dates{font-size:.76rem;color:var(--muted);margin-top:4px}.hotel{font-size:.77rem;color:#d5dce5;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tile-status{font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-top:5px}.arrow{color:var(--gold);font-size:1.5rem;padding:0 3px}.flag{font-size:1.05rem}
+.detail{display:none;margin-top:22px;border:1px solid var(--line);border-radius:22px;background:rgba(23,38,58,.9);overflow:hidden;box-shadow:0 18px 50px #0004}.detail.open{display:block;animation:rise .28s ease}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.detail-hero{min-height:180px;padding:22px;display:flex;flex-direction:column;justify-content:end;background-size:cover;background-position:center;position:relative}.detail-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,21,34,.96),rgba(12,21,34,.05))}.detail-hero>*{position:relative}.detail-hero h2{font:2rem Georgia,serif;margin:4px 0}.detail-hero p{margin:0;color:#e0e5eb;font-size:.84rem}.detail-body{padding:18px}.detail-actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.pill{border:1px solid var(--line);border-radius:99px;padding:7px 11px;color:var(--gold2);font-size:.73rem;background:#d6b56d0d}
+.day{border-top:1px solid var(--line);padding:16px 0 7px}.day:first-child{border-top:0;padding-top:0}.day-head{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:10px}.day h3{font:1.12rem Georgia,serif;margin:0}.day-date{color:var(--gold);font-size:.73rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.event{display:grid;grid-template-columns:68px 1fr;gap:10px;padding:9px 0;border-top:1px solid rgba(255,255,255,.055)}.event:first-of-type{border-top:0}.time{color:var(--gold2);font-size:.77rem;font-weight:750;font-variant-numeric:tabular-nums}.event strong{display:block;font-size:.88rem}.event p{margin:2px 0 0;color:var(--muted);font-size:.79rem}.tag{display:inline-block;font-size:.62rem;text-transform:uppercase;letter-spacing:.08em;color:var(--green);border:1px solid #9ac7a455;border-radius:5px;padding:2px 5px;margin-left:6px;vertical-align:1px}.tag.idea{color:#c4cbd6;border-color:#aab6c455}
+.note{background:#26364a;border-left:3px solid var(--gold);padding:11px 13px;border-radius:0 10px 10px 0;color:#d5dce5;font-size:.78rem;margin:12px 0}.transport{background:#19283b;border:1px solid var(--line);border-radius:13px;padding:12px;margin:10px 0}.transport b{color:var(--gold2)}.transport .route{font-size:.86rem;font-weight:700}.transport small{color:var(--muted)}
+.footer{text-align:center;color:#8290a1;font-size:.72rem;margin:28px 0 0}.close{float:right;border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--gold2);padding:6px 11px;cursor:pointer}
+@media(max-width:540px){.wrap{padding:13px 12px 42px}.hero{padding:23px 18px 18px;border-radius:21px}.hero-art{margin-left:-18px;margin-right:-18px;height:175px}.tile{grid-template-columns:88px 1fr auto;gap:11px;padding:8px}.photo{height:82px}.tile h3{font-size:1.1rem}.hotel{font-size:.71rem}.stats{gap:6px}.stat{padding:10px 5px}.stat b{font-size:1.15rem}.detail-body{padding:14px}.event{grid-template-columns:57px 1fr}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="hero">
+  <div class="eyebrow">Our family · December 2026</div>
+  <h1>The Pillai Family <span>Europe Adventure</span></h1>
+  <div class="sub">2–19 December 2026 · Five countries · Seven stays · Four travellers</div>
+  <div class="hero-art" aria-label="3D relief map of Europe showing our family route and miniature landmarks" style="height:auto;aspect-ratio:16/9;background:#17372f;z-index:0">
+    <img src="Pillai_Family_Europe_Adventure_Map.webp" alt="Illustrated 3D relief map of Europe with the Pillai family's route and landmarks including the Colosseum, Matterhorn, Eiffel Tower, Venice canals, Bruges belfry and Amsterdam canal houses" style="display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0">
+  </div>
+  <div class="stats">
+    <div class="stat"><b>4</b><small>Travellers</small></div>
+    <div class="stat"><b>5</b><small>Countries</small></div>
+    <div class="stat"><b>7</b><small>City stays</small></div>
+  </div>
+  <div class="status"><i class="pulse"></i><div><strong id="statusTitle">Rome is next!</strong><br><span id="statusText">Your European adventure begins 2 December.</span></div></div>
+</header>
+
+<div class="section-head"><div><div class="eyebrow">The grand tour</div><h2>Our journey</h2></div><p>Tap a city to explore ↗</p></div>
+<section class="journey" id="journey" aria-label="Trip destinations"></section>
+<section class="detail" id="detail" aria-live="polite">
+  <div class="detail-hero" id="detailHero"><button class="close" id="closeDetail">Close ✕</button><div id="detailEyebrow" class="eyebrow"></div><h2 id="detailTitle"></h2><p id="detailSubtitle"></p></div>
+  <div class="detail-body" id="detailBody"></div>
+</section>
+<div class="footer">Made with ❤️ for Shaun, Yaadhna, Sophia & Kayan · The Pillai Family Europe Adventure 2026</div>
+</main>
+<script>
+const cities = [
+{ id:"rome",name:"Rome",flag:"🇮🇹",country:"Italy",start:"2026-12-02",end:"2026-12-05",dates:"2–5 December · 3 nights",hotel:"Singer Palace",img:"https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1000&q=82",days:[
+{date:"Wednesday · 2 December",items:[
+["12:40","Arrive in Rome","Scheduled arrival at Fiumicino Airport."],
+["15:00","Singer Palace","Planned hotel arrival and check-in; settle in after the journey."],
+["15:00–16:30","Rest and refresh","A little downtime after travelling."],
+["17:30","Family photoshoot","Rome photoshoot · confirmed booking."],
+["Evening","First walk around Rome","After the photoshoot, enjoy the city and dinner nearby.", "idea"]]},
+{date:"Thursday · 3 December",items:[
+["08:45","Colosseum tour","LivTours booking · confirmed."],
+["After tour","Roman Forum & Palatine Hill","Suggested sightseeing if time and energy allow.", "idea"],
+["15:00","Gladiator School","Family activity · confirmed booking."],
+["Later","Rome evening stroll","Trevi Fountain, Spanish Steps or Pantheon if not already visited.", "idea"]]},
+{date:"Friday · 4 December",items:[
+["08:30","Vatican Museums & Sistine Chapel","Admission for four · confirmed (€80 total); self-guided admission, not a guided tour."],
+["11:30","St Peter’s Basilica","Planned follow-up visit."],
+["Afternoon","Explore the Vatican area","Lunch in Prati; optional Castel Sant’Angelo or Piazza Navona.", "idea"]]},
+{date:"Saturday · 5 December",items:[
+["08:10","Train to Florence","Frecciarossa 9516 · scheduled arrival 09:46."],
+["09:46","Arrive in Florence","Continue to IL Tornabuoni and leave luggage / check in as arranged."]]}]},
+{ id:"florence",name:"Florence",flag:"🇮🇹",country:"Italy",start:"2026-12-05",end:"2026-12-07",dates:"5–7 December · 2 nights",hotel:"IL Tornabuoni Hotel",img:"https://images.unsplash.com/photo-1543429257-9b4b7f8f8f7b?auto=format&fit=crop&w=1000&q=82",days:[
+{date:"Saturday · 5 December",items:[
+["09:46","Arrive from Rome","Frecciarossa 9516."],
+["Morning","Hotel and historic centre","Leave luggage at IL Tornabuoni; explore the Duomo, Piazza della Signoria and Ponte Vecchio.", "idea"],
+["14:00","Accademia Gallery – David","Timed admission · confirmed."],
+["Evening","Florence","Dinner and an evening wander around the historic centre.", "idea"]]},
+{date:"Sunday · 6 December · Pisa day trip",items:[
+["08:28","Train to Pisa","Florence–Pisa journey; ticket status needs checking."],
+["11:30","Leaning Tower of Pisa","Timed visit · planned booking."],
+["Afterwards","Piazza dei Miracoli","See the Cathedral and Baptistery.", "idea"],
+["14:54","Train back to Florence","Scheduled arrival 16:08."]]},
+{date:"Monday · 7 December",items:[
+["12:20","Train to Venice","Scheduled arrival 14:34."],
+["14:34","Arrive in Venice","Continue to Hotel Splendid Venice."]]}]},
+{ id:"venice",name:"Venice",flag:"🇮🇹",country:"Italy",start:"2026-12-07",end:"2026-12-09",dates:"7–9 December · 2 nights",hotel:"Hotel Splendid Venice",img:"https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&fit=crop&w=1000&q=82",days:[
+{date:"Monday · 7 December",items:[
+["14:34","Arrive in Venice","Train from Florence; private transfer from Santa Lucia station was arranged for up to eight bags."],
+["Afternoon","Check in and explore","Settle into Hotel Splendid Venice and enjoy the canals.", "idea"]]},
+{date:"Tuesday · 8 December",items:[
+["09:00","Doge’s Palace","Timed visit · confirmed."],
+["10:00","Museo Correr","Timed visit · confirmed."],
+["11:00","Venetian cooking class","Family cooking experience · confirmed."],
+["14:30","St Mark’s Basilica","Timed visit · confirmed."],
+["Evening","Venice at leisure","Explore the canals and enjoy dinner.", "idea"]]},
+{date:"Wednesday · 9 December",items:[
+["11:48","Train to Milan","Venice–Milan; scheduled arrival 14:15."],
+["15:10","Train to Visp","Milan–Visp; scheduled arrival 17:25."],
+["Evening","Continue to Zermatt","Arrival in Zermatt was planned for approximately 18:50; confirm the final connection."]]}]},
+{ id:"zermatt",name:"Zermatt",flag:"🇨🇭",country:"Switzerland",start:"2026-12-09",end:"2026-12-11",dates:"9–11 December · 2 nights",hotel:"Hotel Alpenhof",img:"https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=82",days:[
+{date:"Wednesday · 9 December",items:[
+["17:25","Arrive Visp","Train from Milan."],
+["Evening","Continue to Zermatt","Planned arrival approximately 18:50; Hotel Alpenhof station transfer was arranged."],
+["Evening","Hotel Alpenhof","Penthouse Deluxe · breakfast included; booking paid."]]},
+{date:"Thursday · 10 December",items:[
+["Morning","Matterhorn views","A full day to enjoy Zermatt and the mountain scenery."],
+["Daytime","Mountain experience","Cable-car / mountain activities were on the wish list; check weather and operating conditions locally."],
+["Evening","Zermatt","Enjoy the village and hotel."]]},
+{date:"Friday · 11 December",items:[
+["09:06","Train to Paris","Zermatt–Paris, via Visp and Lausanne; scheduled arrival 16:04."],
+["16:04","Arrive in Paris","Continue to Sofitel Paris Baltimore."]]}]},
+{ id:"paris",name:"Paris",flag:"🇫🇷",country:"France",start:"2026-12-11",end:"2026-12-14",dates:"11–14 December · 3 nights",hotel:"Sofitel Paris Baltimore",img:"https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=82",days:[
+{date:"Friday · 11 December",items:[
+["16:04","Arrive in Paris","Train from Zermatt via Visp and Lausanne."],
+["Evening","Sofitel Paris Baltimore","Eiffel Family Suite / communicating rooms with guaranteed Eiffel Tower view; paid booking."],
+["Evening","First Paris evening","Keep the evening relaxed after the train journey.", "idea"]]},
+{date:"Saturday · 12 December",items:[
+["To be confirmed","Paris Catacombs","Four tickets were planned, aiming for 14:30. Booking reminder is set for 5 December; not yet confirmed."],
+["Flexible","Explore Paris","Eiffel Tower area and nearby sights.", "idea"]]},
+{date:"Sunday · 13 December",items:[
+["Flexible","Louvre Museum","Planned visit; exact entry time not recorded here."],
+["Flexible","Paris highlights","Enjoy the city; Catacombs / Louvre order can be adjusted around confirmed ticket times.", "idea"]]},
+{date:"Monday · 14 December",items:[
+["10:55","Train to Brussels","Paris–Brussels; scheduled arrival 12:16."],
+["After arrival","Continue to Bruges","Brussels–Bruges connection time not recorded; check the ticket / station boards."]]}]},
+{ id:"bruges",name:"Bruges",flag:"🇧🇪",country:"Belgium",start:"2026-12-14",end:"2026-12-16",dates:"14–16 December · 2 nights",hotel:"Grand Hotel Casselbergh Bruges",img:"https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1000&q=82",days:[
+{date:"Monday · 14 December",items:[
+["12:16","Arrive Brussels","Train from Paris."],
+["To be confirmed","Brussels–Bruges train","Check the SNCB connection and platform."],
+["Afternoon","Grand Hotel Casselbergh","Two rooms booked; canal-view room noted."],
+["Evening","Explore Bruges","Enjoy the medieval centre and canals.", "idea"]]},
+{date:"Tuesday · 15 December",items:[
+["Flexible","Discover Bruges","Historic market square, medieval streets, canals and Belgian chocolate."],
+["Flexible","Family day","Keep time for waffles, chocolate shops and relaxed exploring.", "idea"]]},
+{date:"Wednesday · 16 December",items:[
+["10:53","Train from Brussels to Amsterdam","Scheduled departure; allow time to travel from Bruges to Brussels."],
+["12:50","Arrive Amsterdam","Continue to Sofitel Legend The Grand."]]}]},
+{ id:"amsterdam",name:"Amsterdam",flag:"🇳🇱",country:"Netherlands",start:"2026-12-16",end:"2026-12-19",dates:"16–19 December · 3 nights",hotel:"Sofitel Legend The Grand Amsterdam",img:"https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&fit=crop&w=1000&q=82",days:[
+{date:"Wednesday · 16 December",items:[
+["12:50","Arrive Amsterdam","Train from Brussels."],
+["Afternoon","Sofitel Legend The Grand","Imperial two-bedroom suite; booking paid."],
+["Evening","Amsterdam canals","Settle in and enjoy the city.", "idea"]]},
+{date:"Thursday · 17 December",items:[
+["Flexible","Explore Amsterdam","Canals, historic streets and family sightseeing; final daily plan to be added."]]},
+{date:"Friday · 18 December",items:[
+["Flexible","Final full day","Enjoy Amsterdam, shopping and a relaxed family day."]]},
+{date:"Saturday · 19 December",items:[
+["To be confirmed","Departure day","Check flight time, airport transfer and checkout arrangements."]]}]}
+];
+
+const fmt = d => new Date(d+"T12:00:00");
+const today = new Date(); today.setHours(0,0,0,0);
+function currentCity(){return cities.find(c=>today>=fmt(c.start)&&today<fmt(c.end));}
+function renderJourney(){
+ const active=currentCity(); const start=fmt("2026-12-02"), end=fmt("2026-12-19");
+ const title=document.getElementById("statusTitle"), text=document.getElementById("statusText");
+ if(today<start){title.textContent="Rome is next!";text.textContent="Your European adventure begins 2 December. Get ready!";}
+ else if(active){title.textContent=active.name+" is our current stop!";text.textContent="Tap the highlighted tile to see today's plan.";}
+ else if(today>=end){title.textContent="Adventure complete!";text.textContent="What an unforgettable family journey.";}
+ else{title.textContent="Between destinations";text.textContent="Check today's travel details in the itinerary.";}
+ const host=document.getElementById("journey");host.innerHTML="";
+ cities.forEach((c,i)=>{
+  const isActive=active&&active.id===c.id; const done=today>=fmt(c.end);
+  const b=document.createElement("button");b.className="tile"+(isActive?" active":"")+(done?" done":"");
+  b.setAttribute("aria-label","Open "+c.name+" itinerary");
+  b.innerHTML=`<div class="photo" style="background-image:url('${c.img}')"></div><div class="tile-main"><div class="tile-top"><span class="flag">${c.flag}</span><h3>${c.name}</h3></div><div class="dates">${c.dates}</div><div class="hotel">${c.hotel}</div><div class="tile-status">${isActive?"● CURRENT CITY":done?"✓ COMPLETED": "UPCOMING"}</div></div><div class="arrow">›</div>`;
+  b.addEventListener("click",()=>openCity(c.id));host.appendChild(b);
+ });
+}
+function openCity(id){
+ const c=cities.find(x=>x.id===id);if(!c)return;
+ document.getElementById("detail").classList.add("open");
+ document.getElementById("detailHero").style.backgroundImage=`linear-gradient(0deg,rgba(12,21,34,.35),rgba(12,21,34,.1)),url('${c.img}')`;
+ document.getElementById("detailEyebrow").textContent=c.flag+"  "+c.country+" · "+c.dates;
+ document.getElementById("detailTitle").textContent=c.name;
+ document.getElementById("detailSubtitle").textContent="Stay: "+c.hotel;
+ const body=document.getElementById("detailBody");
+ const hotelQuery=encodeURIComponent(c.hotel+" "+c.name);
+ body.innerHTML=`<div class="detail-actions"><span class="pill">📍 ${c.name}</span><span class="pill">🏨 ${c.hotel}</span><span class="pill">👨‍👩‍👧‍👦 Family of four</span><a class="pill" style="text-decoration:none" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${hotelQuery}">Open hotel in Google Maps ↗</a></div>`;
+ c.days.forEach(day=>{
+  let section=document.createElement("div");section.className="day";
+  let h=document.createElement("div");h.className="day-head";h.innerHTML=`<h3>${day.date}</h3><span class="day-date">DAILY PLAN</span>`;section.appendChild(h);
+  day.items.forEach(item=>{
+   let e=document.createElement("div");e.className="event";
+   let tag=item[3]==="idea"?'<span class="tag idea">Idea</span>':(item[3]==="confirmed"?'':'');
+   let confirmed=/confirmed/i.test(item[2])||["Colosseum tour","Gladiator School","Vatican Museums & Sistine Chapel","Accademia Gallery – David","Doge’s Palace","Museo Correr","Venetian cooking class","St Mark’s Basilica"].includes(item[1]);
+   if(confirmed)tag='<span class="tag">Booked</span>';
+   e.innerHTML=`<div class="time">${item[0]}</div><div><strong>${item[1]} ${tag}</strong><p>${item[2]}</p></div>`;section.appendChild(e);
+  });body.appendChild(section);
+ });
+ // Transport summaries where exact train information is available
+ const transport={
+  rome:[["Frecciarossa 9516","Rome → Florence · 5 Dec","08:10 – 09:46"]],
+  florence:[["Florence → Pisa","6 Dec","08:28 – 09:28"],["Pisa → Florence","6 Dec","14:54 – 16:08"],["Florence → Venice","7 Dec","12:20 – 14:34"]],
+  venice:[["Venice → Milan","9 Dec","11:48 – 14:15"],["Milan → Visp","9 Dec","15:10 – 17:25"]],
+  zermatt:[["Zermatt → Paris","11 Dec · via Visp / Lausanne","09:06 – 16:04"]],
+  paris:[["Paris → Brussels","14 Dec","10:55 – 12:16"]],
+  bruges:[["Brussels → Amsterdam","16 Dec","10:53 – 12:50"]]
+ }[id];
+ if(transport){let t=document.createElement("div");t.className="transport";t.innerHTML="<b>🚆 Rail connections</b>"+transport.map(x=>`<p class="route">${x[0]}</p><small>${x[1]} · ${x[2]}</small>`).join("<hr style='border:0;border-top:1px solid #ffffff18;margin:9px 0'>");body.appendChild(t);}
+ const n=document.createElement("div");n.className="note";n.textContent="Booking status is shown where details were available when this guide was prepared. Check your original tickets and provider messages for live platform, gate and timetable changes. Items marked as ideas are suggestions, not reservations.";body.appendChild(n);
+ document.getElementById("detail").scrollIntoView({behavior:"smooth",block:"start"});
+}
+document.getElementById("closeDetail").addEventListener("click",()=>document.getElementById("detail").classList.remove("open"));
+renderJourney();
+</script>
+</body></html>
